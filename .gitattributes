@@ -1,0 +1,10 @@
+# 文本文件统一使用 LF 换行
+* text=auto eol=lf
+
+# 二进制文件不做行尾转换
+*.bsp binary
+*.nav binary
+*.smx binary
+*.so binary
+*.vpk binary
+patch/srcds_linux64 binary
