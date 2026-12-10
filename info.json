@@ -23,13 +23,20 @@
             }
         ],
         "volumes": [],
-        "env": [],
+        "env": [
+            {
+                "name": "RCON_PASSWORD",
+                "value": "",
+                "secret": true,
+                "desc": "RCON 密码，留空则不启用 RCON；切换 gamemode 需用它执行 exec"
+            }
+        ],
         "extraArgs": ""
     },
     "variants": [
         {
             "key": "latest",
-            "name": "对决",
+            "name": "多模式",
             "tag": "latest",
             "container": "counter-strike-source-server"
         }
